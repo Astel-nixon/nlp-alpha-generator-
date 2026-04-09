@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific data & results
+data/
+results/
+*.csv
+*.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
