@@ -2,7 +2,7 @@
 
 Extracts systematic trading signals from financial news using FinBERT sentiment analysis and LLM-based entity relation extraction. Built on methodology developed during my MSc dissertation on *Faithful Summarization and Entity Relation Extraction in Large Language Models* (University of Bristol, 2024).
 
-**Live dashboard: `streamlit run dashboard/app.py`
+
 
 
 
